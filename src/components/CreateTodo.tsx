@@ -1,5 +1,4 @@
 import { useState, ChangeEvent } from 'react'
-import { useUser } from '@clerk/nextjs'
 import { api } from '../utils/api'
 
 type CreateTodoProps = {
